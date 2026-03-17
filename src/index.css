@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050a14;
+  color: #e0f0ff;
+  font-family: 'Rajdhani', sans-serif;
+  overflow-x: hidden;
+}
